@@ -20,5 +20,7 @@ python -m pip install biopython
 
 - `data/structures/`: downloaded structures; gitignored.
 - `results/*.csv` and `results/*.json`: benchmark outputs; gitignored.
+- The latest run writes `results/bench_summary.csv` and `results/bench_summary.json`; SeqIO uses the `pdb-atom` format for PDB and `cif-atom` for mmCIF.
+- For 1AOI, SeqIO returns protein chains A-H but omits DNA chains I-J, so `mol_type_match` does not verify full chain coverage.
 
-**Status:** v0.1 scaffolding and baseline runner are in place; larger ID sets and edge-case diffs are next.
+**Status:** v0.1 baseline and edge-case structures have been run.

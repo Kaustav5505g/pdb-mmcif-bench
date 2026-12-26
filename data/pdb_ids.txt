@@ -6,3 +6,10 @@
 1HVR
 2LYZ
 3NIR
+
+# Edge cases: large assembly, mmCIF-only, altlocs, modified/hybrid chains
+1AON
+4V6X
+1EJG
+1AOI
+1GFL
